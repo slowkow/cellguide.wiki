@@ -1,0 +1,10 @@
+Welcome to the cellguide wiki!
+
+## Interesting or related work
+
+Some of the projects below might be interesting to integrate with cellguide, or to inspire new features:
+
+* https://vcg.informatik.uni-rostock.de/~ct/software/RMC/
+
+* https://observablehq.com/@john-guerra/navio?collection=@john-guerra/navio
+ 
