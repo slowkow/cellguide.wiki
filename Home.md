@@ -7,4 +7,7 @@ Some of the projects below might be interesting to integrate with cellguide, or 
 * https://vcg.informatik.uni-rostock.de/~ct/software/RMC/
 
 * https://observablehq.com/@john-guerra/navio?collection=@john-guerra/navio
- 
+
+## Interesting CSS or Javascript libraries
+
+* https://github.com/shoelace-style/shoelace
