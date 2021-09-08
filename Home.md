@@ -8,6 +8,6 @@ Some of the projects below might be interesting to integrate with cellguide, or 
 
 * https://observablehq.com/@john-guerra/navio?collection=@john-guerra/navio
 
-## Interesting CSS or Javascript libraries
-
 * https://github.com/shoelace-style/shoelace
+
+* https://github.com/lineupjs/lineupjs
