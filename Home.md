@@ -13,3 +13,5 @@ Some of the projects below might be interesting to integrate with cellguide, or 
 * https://github.com/lineupjs/lineupjs
 
 * https://flekschas.github.io/regl-scatterplot/transition.html
+
+* https://github.com/snowpackjs/astro
