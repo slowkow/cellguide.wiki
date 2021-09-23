@@ -15,3 +15,5 @@ Some of the projects below might be interesting to integrate with cellguide, or 
 * https://flekschas.github.io/regl-scatterplot/transition.html
 
 * https://github.com/snowpackjs/astro
+
+* https://www.authelia.com/docs/deployment/supported-proxies/nginx.html
