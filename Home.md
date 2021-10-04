@@ -17,3 +17,5 @@ Some of the projects below might be interesting to integrate with cellguide, or 
 * https://github.com/snowpackjs/astro
 
 * https://www.authelia.com/docs/deployment/supported-proxies/nginx.html
+
+* https://github.com/graphology/graphology
